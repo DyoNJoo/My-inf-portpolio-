@@ -2,7 +2,7 @@
 
     const spanE1 = document.querySelector("main .text-3 span");
 
-    const txtArr = ['Web Publisher', 'Front-End Developer', 'Back-End Developer'];
+    const txtArr = ['Front-End Developer', 'UI/UX Designer', 'Web Publisher'];
 
     let index = 0;
 

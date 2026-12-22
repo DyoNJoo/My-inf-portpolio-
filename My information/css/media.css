@@ -7,6 +7,27 @@
         width: 600px;
     }
 
+    .skills .container {
+        width: 92%;
+    }
+
+    .skills .skills-self {
+        gap: 2rem;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+    }
+
+    .experience-period {
+        padding-top: 0;
+    }
+
     section .about-self .left {
         width: 100%;
         margin-bottom: 1.5rem;
@@ -66,6 +87,15 @@
         width: 400px;
     }
 
+    .skills .container {
+        width: 92%;
+    }
+
+    .skills .skills-self {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
     section .do-me .do-inner {
         width: 100%;
         margin-right: 0;
@@ -80,6 +110,24 @@
     section .container {
         width: 360px;
     }
+
+    .skills .container {
+        width: 92%;
+    }
+
+    .about-name {
+        font-size: 2rem;
+    }
+
+    .about-tagline {
+        padding: 0.85rem 1rem;
+        font-size: 1rem;
+    }
+
+    .about-copy p {
+        font-size: 1rem;
+    }
+
 }
 
 @media screen and (max-width:400px) {

@@ -18,7 +18,7 @@
     <header>
         <div class="container">
             <h1>
-                <button>MIN YONG</button>
+                <button>LeeMY</button>
             </h1>
             <nav>
                 <ul>
@@ -59,14 +59,20 @@
             </div>
             <div class="about-self">
                 <div class="left">
-                    <img src="images/me_alone.png" alt="">
+                    <img src="images/me_alone.png" alt="이민용의 프로필 사진">
                 </div>
                 <div class="right">
-                    <h3>Hello, <br><strong>I'm Min yong, Lee!</strong></h3>
-                    <br>
-                    <p>I'm Web Publisher And Front-End Developer.</p>
-                    <br>
-                    <p>Wonkwang University - Business Administration / Computer-Software Engineering</p>
+                    <p class="about-greeting">Hello,</p>
+                    <h3 class="about-name">I'm Min yong, Lee!</h3>
+                    <p class="about-tagline">"기획, 디자인, 개발 다 하는 인간 Codex가 되도록 노력 중"</p>
+                    <div class="about-copy">
+                        <p>경영학부 / 컴퓨터소프트웨어공학과 출신, UI/UX 관점에서 사용자 친화적인 서비스 기획을 하기 위해 Front-End를 공부 중입니다. Adobe Tool이나 Figma는 아직 잘 못 다루지만 디자인 감각은 약간 있습니다. :)</p>
+                        <p>Team K'mosh에서 프론트엔드 개발과 UI/UX 디자인을 담당하고 있으며, 그 외 프로젝트에서도 활발히 참여 중에 있습니다.</p>
+                    </div>
+                    <div class="about-education">
+                        <span>Education</span>
+                        <p>Wonkwang University<br>Business Administration / Computer-Software Engineering</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -79,38 +85,85 @@
                 <h2>What I Learned</h2>
             </div>
             <div class="skills-self">
-                <div class="left">
-                    <h3>
-                        My Skills & Experiences
-                    </h3>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Temboribus tempore delectus consequuntur. Eveniet, impedit
-                        deleniti consectetur non doloribus distinctio porro, ipsam quam
-                        nam laudantium molestiae assumenda oditeius, dicta dolores.
-                    </p>
+                <div class="left experience">
+                    <h3>My Skills &amp; Experiences</h3>
+                    <p class="skills-intro">제품 운영 경험과 웹 개발·디자인 경험을 함께 쌓아가고 있습니다.</p>
+                    <div class="toolkit">
+                        <div class="toolkit-group">
+                            <h5>Develop</h5>
+                            <ul class="toolkit-tags">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>jQuery</li>
+                                <li>Dart</li>
+                                <li>Flutter SDK</li>
+                                <li>Bootstrap</li>
+                                <li>Java</li>
+                                <li>MongoDB</li>
+                            </ul>
+                        </div>
+                        <div class="toolkit-group">
+                            <h5>Design</h5>
+                            <ul class="toolkit-tags">
+                                <li>Figma</li>
+                                <li>Adobe Tool</li>
+                            </ul>
+                        </div>
+                        <div class="toolkit-group">
+                            <h5>AI Tool</h5>
+                            <ul class="toolkit-tags">
+                                <li>ChatGPT Codex</li>
+                                <li>Claude</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <ol class="experience-list">
+                        <li class="experience-item">
+                            <span class="experience-period">2023 ~ 현재</span>
+                            <div class="experience-detail">
+                                <h4>Merchandiser (MD)</h4>
+                                <p>상품 운영팀에서 MD로 근무하며 제품과 운영 흐름에 대한 실무 경험을 쌓고 있습니다.</p>
+                            </div>
+                        </li>
+                        <li class="experience-item">
+                            <span class="experience-period">2023. 02 ~ 현재</span>
+                            <div class="experience-detail">
+                                <h4>Team K'mosh</h4>
+                                <p>프론트엔드 개발과 UI/UX 디자인을 맡아 화면 구성과 사용 경험을 함께 다룹니다.</p>
+                                <span class="experience-role">Front-End Developer · UI/UX Designer</span>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
-                <div class="right">
-                    <div class="bars">
-                        <div class="bars-content">
-                            <span>HTML</span>
-                            <span>90%</span>
-                        </div>
-                        <progress id="progress" value="90" min="0" max="100"></progress>
-                    </div>
-                    <div class="bars">
-                        <div class="bars-content">
-                            <span>CSS</span>
-                            <span>65%</span>
-                        </div>
-                        <progress id="progress" value="65" min="0" max="100"></progress>
-                    </div>
-                    <div class="bars">
-                        <div class="bars-content">
-                            <span>JavaScript</span>
-                            <span>60%</span>
-                        </div>
-                        <progress id="progress" value="60" min="0" max="100"></progress>
+                <div class="right project-panel">
+                    <h3>My Project</h3>
+                    <ol class="project-list">
+                        <li class="project-card">
+                            <p class="project-period">2022. 12. ~ 2023. 01.</p>
+                            <h4>Mittchoco</h4>
+                            <p class="project-description">일러스트레이터 포트폴리오 홈페이지</p>
+                            <p class="project-role">Front-End Developer · UI/UX Designer · Web Publisher</p>
+                        </li>
+                        <li class="project-card">
+                            <p class="project-period">2023. 11 ~ 2023. 12.</p>
+                            <h4>WooSulCho</h4>
+                            <p class="project-description">전통주 사이트</p>
+                            <p class="project-role">Front-End Developer · Web Publisher</p>
+                        </li>
+                        <li class="project-card">
+                            <p class="project-period">2024 ~ 2025</p>
+                            <h4>DRUNK</h4>
+                            <p class="project-description">칵테일 커뮤니티</p>
+                            <p class="project-role">Front-End Developer · UI/UX Designer</p>
+                        </li>
+                        <li class="project-card">
+                            <p class="project-period">2025 ~ 현재</p>
+                            <h4>VOYAGE</h4>
+                            <p class="project-description">여행 계획</p>
+                            <p class="project-role">Front-End Developer · UI/UX Designer</p>
+                        </li>
+                    </ol>
                 </div>
             </div>
         </div>
@@ -123,33 +176,33 @@
                 <h2>My Community Site</h2>
             </div>
             <div class="do-me">
-                <div class="do-inner">
+                <a class="do-inner" href="https://www.instagram.com/miiiiii_nyong" target="_blank" rel="noopener noreferrer" aria-label="Instagram 프로필 새 탭에서 열기">
                     <div class="icon">
-                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                     </div>
                     <div class="content">
                         <h3>Instagram</h3>
                         <p>My Instagram</p>
-                    </div>
-                </div>
-                <div class="do-inner">
+                   </div>
+                </a>
+                <a class="do-inner" href="https://github.com/DyoNJoo" target="_blank" rel="noopener noreferrer" aria-label="GitHub 프로필 새 탭에서 열기">
                     <div class="icon">
-                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
                     </div>
                     <div class="content">
-                        <h3>Facebook</h3>
-                        <p>My Facebook</p>
+                        <h3>GitHub</h3>
+                        <p>My Github</p>
                     </div>
-                </div>
-                <div class="do-inner">
+                </a>
+                <a class="do-inner" href="https://steamcommunity.com/profiles/76561198283149568/" target="_blank" rel="noopener noreferrer" aria-label="Steam 프로필 새 탭에서 열기">
                     <div class="icon">
-                        <i class="fa-brands fa-steam"></i>
+                        <i class="fa-brands fa-steam" aria-hidden="true"></i>
                     </div>
                     <div class="content">
                         <h3>Steam</h3>
                         <p>My Steam</p>
                     </div>
-                </div>
+                </a>
             </div>
         </div>
     </section>
@@ -173,20 +226,23 @@
                     </div>
                 </div>
                 <div class="right">
-                    <form action="#">
+                    <form id="contact-form" action="https://formsubmit.co/ajax/inouemarina@naver.com" method="POST" aria-describedby="contact-status">
+                        <input type="hidden" name="_subject" value="LeeMY 포트폴리오 문의">
+                        <input type="hidden" name="_template" value="table">
                         <div class="form-group">
                             <label for="name">Name</label>
-                            <input type="text" id="name">
+                            <input type="text" id="name" name="name" autocomplete="name" required>
                         </div>
                         <div class="form-group">
                             <label for="email">E-mail</label>
-                            <input type="text" id="email">
+                            <input type="email" id="email" name="email" autocomplete="email" required>
                         </div>
                         <div class="form-group">
                             <label for="msg">Message</label>
-                            <textarea id="msg"></textarea>
+                            <textarea id="msg" name="message" required></textarea>
                         </div>
                         <button type="submit">Send</button>
+                        <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
                     </form>
                 </div>
             </div>
@@ -196,9 +252,9 @@
         <div class="container">
             <div class="left">
                 <h>
-                    <h>본 홈페이지는 학습용으로 제작된 홈페이지입니다.
+                    <h>본 사이트는 포트폴리오용으로 제작되었으며, 상업적 용도로 사용될 수 없습니다.</h>
                         <br>
-                        (This website has been created for educational purposes.)
+                        (This website was created for portfolio purposes only and may not be used for commercial purposes.)
                     </h>
                 </h>
             </div>
@@ -215,5 +271,6 @@
     <script src="js/move.js"></script>
     <script src="js/scroll_request.js"></script>
     <script src="js/scroll.js"></script>
+    <script src="js/contact.js"></script>
 </body>
 </html>
