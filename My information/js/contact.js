@@ -7,7 +7,7 @@ if (contactForm) {
 
     contactForm.addEventListener("submit", async (event) => {
         event.preventDefault();
-        contactStatus.textContent = "전송 중입니다...";
+        contactStatus.textContent = "Sending...";
         submitButton.disabled = true;
         submitButton.textContent = "Sending...";
 
@@ -28,10 +28,10 @@ if (contactForm) {
                 throw new Error("Contact form submission failed");
             }
 
-            contactStatus.textContent = "메시지가 접수되었습니다. 확인 후 이메일로 답변드리겠습니다.";
+            contactStatus.textContent = "Your message has been received. We will review it and respond via email.";
             contactForm.reset();
         } catch (error) {
-            contactStatus.textContent = "전송에 실패했습니다. 잠시 후 다시 시도해 주세요.";
+            contactStatus.textContent = "Failed to send your message. Please try again later.";
         } finally {
             submitButton.disabled = false;
             submitButton.textContent = originalButtonText;
